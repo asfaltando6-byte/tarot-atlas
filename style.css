@@ -43,7 +43,6 @@ li:before{content:'✓';color:var(--rust);position:absolute;left:0}
 .plans a{padding:0 10px;font-size:14px}
 .plans article+article a{background:white;color:var(--purple);border:2px solid}
 .plans article+article a:hover{background:#f4eafd}
-[role=status]:not(:empty){margin-top:12px}
 .faq .wrap{max-width:800px}
 footer{color:white;background:var(--ink);padding:30px max(6vw, (100vw - 840px)/2);font-size:14px}
 aside{display:none}

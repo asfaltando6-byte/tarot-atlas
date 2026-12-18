@@ -1,21 +1,3 @@
-// Substitua cada marcador pelo endereço de pagamento do plano correspondente.
-const checkout = {
-  completo: '<LINK_CHECKOUT_A_DEFINIR>',
-  basico: '<LINK_CHECKOUT_A_DEFINIR>'
-};
-
-document.querySelectorAll('[data-plan]').forEach(link => {
-  const url = checkout[link.dataset.plan];
-  if (/^https:\/\//i.test(url)) {
-    link.href = url;
-  } else {
-    link.addEventListener('click', event => {
-      event.preventDefault();
-      link.nextElementSibling.textContent = 'Prévia da página. O pagamento ainda não está disponível.';
-    });
-  }
-});
-
 const perguntas = document.querySelectorAll('.faq details');
 perguntas.forEach(item => item.addEventListener('toggle', () => {
   if (item.open) perguntas.forEach(outro => {
